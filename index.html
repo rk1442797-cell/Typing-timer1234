@@ -1,0 +1,65 @@
+<html>
+<head>
+<title>typing app</title>
+<style>
+<link href="style.c"></link>
+</style>
+</head>
+
+<body>
+  <div id="startScreen">
+    <h1>🎵 Typing Timer Challenge 🎵</h1>
+    <p>Click below to start and allow music 🎶</p>
+    <button id="startBtn">Start App</button>
+  </div>
+
+  <div class="container" id="appContainer">
+    <h1>🔥 Typing Timer Challenge 🔥</h1>
+    <p id="quote">"Typing fast isn’t magic — it’s practice with rhythm and focus."</p>
+    <textarea id="typed" placeholder="Start typing here..."></textarea>
+    <div id="timer">Time: 0.00s</div>
+
+    <button id="stop">Stop</button>
+    <button id="reset">Reset</button>
+    <button id="countBtn">Count Words</button>
+
+    <div id="wordCount">Words: 0</div>
+
+    <div id="progressContainer">
+      <div id="progressBar"></div>
+    </div>
+
+    <div id="report">
+      <h2>📊 Typing Report</h2>
+      <p id="finalTime"></p>
+      <p id="finalWords"></p>
+      <p id="finalSpeed"></p>
+      <p id="finalAccuracy"></p>
+    </div>
+  </div>
+
+  <!-- Scroll Button -->
+  <button id="scrollTopBtn">⬆️ Top</button>
+
+  <!-- Achievement Popup -->
+  <div id="achievement"></div>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2023/02/28/audio_fafef98f3f.mp3?filename=funky-groove-140.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- Typing Sound -->
+  <audio id="keySound">
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/16/audio_4bff3ce8e6.mp3?filename=keyboard-typing-short-1-15569.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- Tik Tik Sound -->
+  <audio id="tikSound">
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_6efb9b4f84.mp3?filename=tick-tock-112968.mp3" type="audio/mp3">
+  </audio>
+<script>
+<link href="script.js"></link>
+</script>
+</body>
+</html>
